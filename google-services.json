@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "402359655260",
+    "project_id": "fleet-management-f697d",
+    "storage_bucket": "fleet-management-f697d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402359655260:android:c7d551a3603a7ed2aa3f99",
+        "android_client_info": {
+          "package_name": "com.anonymous.westmotive"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFF94tnHrkD_Zi0Z2SaoyRhXNJ7eod4kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
